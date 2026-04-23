@@ -1,0 +1,17 @@
+# python cache files
+
+**pycache**/
+*.pyc
+
+# virtual environment (not needed in repo)
+
+.venv/
+
+# macOS system file
+
+.DS_Store
+
+# editor folders
+
+.vscode/
+.idea/
